@@ -1,0 +1,70 @@
+<svg width="500" height="200" viewBox="0 0 500 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Dégradé cercle/flèches -->
+    <linearGradient id="ringGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff8a00"/>
+      <stop offset="50%" stop-color="#ff2d92"/>
+      <stop offset="100%" stop-color="#8e2de2"/>
+    </linearGradient>
+
+    <!-- Dégradé note + texte -->
+    <linearGradient id="noteGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34d1ff"/>
+      <stop offset="100%" stop-color="#8e2de2"/>
+    </linearGradient>
+
+    <filter id="logoGlow">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Fond transparent -->
+  <rect x="0" y="0" width="500" height="200" fill="none"/>
+
+  <!-- Cercle -->
+  <circle cx="90" cy="100" r="60" fill="none" stroke="url(#ringGradient)" stroke-width="12" filter="url(#logoGlow)"/>
+
+  <!-- Flèche circulaire haut-droite -->
+  <path d="M 90 40
+           A 60 60 0 0 1 145 75
+           L 132 77
+           L 160 95
+           L 155 63
+           L 145 75"
+        fill="url(#ringGradient)" filter="url(#logoGlow)"/>
+
+  <!-- Flèche circulaire bas-gauche -->
+  <path d="M 90 160
+           A 60 60 0 0 1 35 125
+           L 48 123
+           L 20 105
+           L 25 137
+           L 35 125"
+        fill="url(#ringGradient)" filter="url(#logoGlow)"/>
+
+  <!-- Note de musique -->
+  <path d="M 80 80
+           L 115 70
+           L 115 115
+           A 12 12 0 1 1 103 104
+           L 103 86
+           L 80 92
+           L 80 120
+           A 12 12 0 1 1 68 109
+           L 68 84 Z"
+        fill="url(#noteGradient)" filter="url(#logoGlow)"/>
+
+  <!-- Texte Sync -->
+  <text x="190" y="115"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="64"
+        font-weight="600"
+        fill="url(#noteGradient)"
+        filter="url(#logoGlow)">
+    Sync
+  </text>
+</svg>

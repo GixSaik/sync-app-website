@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sync App – FAQ</title>
+
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <div class="left">
+        <img src="assets/logo.svg" style="height:45px;">
+    </div>
+
+    <div class="right">
+        <a href="index.html">Home</a>
+        <a href="app.html">App</a>
+        <a href="login.html">Login</a>
+        <a href="signup.html">Sign Up</a>
+        <a href="faq.html">FAQ</a>
+        <a href="team.html">Team</a>
+        <a href="contact.html">Contact</a>
+        <a href="about.html">About</a>
+        <a href="download.html">Download</a>
+    </div>
+</nav>
+
+<h1 class="section-title scroll-anim">Frequently Asked Questions</h1>
+
+<div class="faq-container scroll-anim">
+
+    <div class="faq-item">
+        <div class="faq-question">What is Sync App? <span>➕</span></div>
+        <div class="faq-answer">
+            Sync App is a futuristic platform where people connect through their music taste.
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <div class="faq-question">How does music matching work? <span>➕</span></div>
+        <div class="faq-answer">
+            Your listening habits are analyzed in real time to find people with similar tastes.
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <div class="faq-question">Is Sync App free? <span>➕</span></div>
+        <div class="faq-answer">
+            Yes! Sync App is completely free to use.
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <div class="faq-question">Can I use Sync App on mobile? <span>➕</span></div>
+        <div class="faq-answer">
+            Yes, a full mobile app is in development with a neon futuristic design.
+        </div>
+    </div>
+
+</div>
+
+<canvas id="visualizer"></canvas>
+<script src="assets/script.js"></script>
+
+<script>
+document.querySelectorAll(".faq-item").forEach(item => {
+    item.addEventListener("click", () => {
+        item.classList.toggle("active");
+    });
+});
+</script>
+
+</body>
+</html>

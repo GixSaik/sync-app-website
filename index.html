@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sync App</title>
+
+    <link rel="stylesheet" href="assets/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<button id="themeBtn" onclick="toggleTheme()">🌙</button>
+<button id="musicBtn" onclick="toggleMusic()">🔇</button>
+
+<!-- LOADING SCREEN -->
+<div id="loading-screen">
+    <img src="assets/logo.svg">
+</div>
+
+<!-- NAVBAR -->
+<nav>
+    <div class="left">
+        <img src="assets/logo.svg" style="height:45px;">
+    </div>
+
+    <div class="right">
+        <a href="index.html">Home</a>
+        <a href="app.html">App</a>
+        <a href="login.html">Login</a>
+        <a href="signup.html">Sign Up</a>
+        <a href="faq.html">FAQ</a>
+        <a href="team.html">Team</a>
+        <a href="contact.html">Contact</a>
+        <a href="about.html">About</a>
+        <a href="download.html">Download</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero scroll-anim">
+    <img src="assets/logo.svg">
+    <h1>Connect Through Music</h1>
+    <p>The futuristic social app where sound brings people together.</p>
+    <a href="app.html" class="button">Discover the App</a>
+</section>
+
+<!-- FEATURES -->
+<h2 class="section-title scroll-anim">Why Sync App?</h2>
+
+<div style="width:80%;margin:auto;">
+    <div class="card scroll-anim">
+        <h3>🎧 Music-Based Matching</h3>
+        <p>Meet people who love the same artists, genres, and vibes.</p>
+    </div>
+
+    <div class="card scroll-anim">
+        <h3>🔊 Real-Time Music Analyzer</h3>
+        <p>Your profile evolves as your listening habits change.</p>
+    </div>
+
+    <div class="card scroll-anim">
+        <h3>📱 Mobile App Preview</h3>
+        <p>Slick neon UI designed to make music social again.</p>
+    </div>
+</div>
+
+<canvas id="visualizer"></canvas>
+<script src="assets/script.js"></script>
+
+</body>
+</html>
